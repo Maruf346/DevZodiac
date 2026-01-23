@@ -1,11 +1,11 @@
-# DevZodiac Academy Portfolio
+# DevZodiac Portfolio
 
-![DevZodiac Logo Motif](https://img.shields.io/badge/DevZodiac-Academy-black?style=for-the-badge)
+![DevZodiac Logo Motif](https://img.shields.io/badge/DevZodiac-Portfolio-black?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-A modern, high-fidelity developer portfolio and educational platform UI. **DevZodiac Academy** is designed with a "Backend-First" philosophy, specifically tailored for engineers specializing in Python, Django, and scalable system architecture.
+A modern, high-fidelity developer portfolio and educational platform UI. **DevZodiac** is designed with a "Backend-First" philosophy, specifically tailored for engineers specializing in Python, Django, and scalable system architecture.
 
 ## 🎨 Design Philosophy
 
