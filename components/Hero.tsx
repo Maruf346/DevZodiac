@@ -11,10 +11,10 @@ const Hero: React.FC = () => {
       <div className="max-w-7xl mx-auto relative">
         <div className="max-w-4xl">
           <span className="inline-block text-[11px] font-bold uppercase tracking-[0.4em] text-black/40 mb-6 transition-all">
-            Est. 2024 — Engineering Excellence
+            Est. 2025 — Engineering Excellence
           </span>
           <h1 className="text-6xl md:text-9xl font-black tracking-tighter leading-[0.9] mb-8">
-            DevZodiac<br />Academy
+            DevZodiac
           </h1>
           <p className="text-xl md:text-2xl text-black/70 mb-12 font-medium tracking-tight max-w-2xl leading-relaxed">
             Where developers grow. Specialized technical education focused on backend architecture, Python, and Django.

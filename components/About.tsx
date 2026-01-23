@@ -15,7 +15,7 @@ const About: React.FC = () => {
             DevZodiac Academy is more than just another tutorial site. It is a refined educational platform for engineers who value precision, scalability, and deep technical understanding.
           </p>
           <p className="text-xl text-black/80 leading-relaxed font-light">
-            We focus exclusively on the **Python & Django** ecosystem. By stripping away the noise of generalist education, we provide a project-based curriculum that mimics high-level industry environments.
+            We focus exclusively on the <b>Python & Django</b> ecosystem. By stripping away the noise of generalist education, we provide a project-based curriculum that mimics high-level industry environments.
           </p>
           <div className="pt-8 border-t border-black/5 grid grid-cols-2 gap-8">
             <div>
