@@ -50,9 +50,9 @@ const Footer: React.FC = () => {
             <div className="flex flex-col gap-3">
               <span className="text-[10px] font-black uppercase tracking-[0.3em] text-black/30">Connect</span>
               <div className="flex gap-6 text-[11px] font-bold uppercase tracking-[0.1em]">
-                <a href="#" className="hover:text-black/50 transition-colors">GitHub</a>
-                <a href="#" className="hover:text-black/50 transition-colors">LinkedIn</a>
-                <a href="#" className="hover:text-black/50 transition-colors">Twitter</a>
+                <a href="https://github.com/Maruf346" className="hover:text-black/50 transition-colors">GitHub</a>
+                <a href="https://www.linkedin.com/in/marufcse318/" className="hover:text-black/50 transition-colors">LinkedIn</a>
+                <a href="https://mobile.twitter.com/MdMaruf11413139" className="hover:text-black/50 transition-colors">Twitter</a>
               </div>
             </div>
           </div>
@@ -63,7 +63,7 @@ const Footer: React.FC = () => {
             &copy; {new Date().getFullYear()} DevZodiac. Built for high-performance engineers.
           </p>
           <p className="text-[10px] text-black/40 font-bold uppercase tracking-[0.3em]">
-            Designed by DevZodiac Labs
+            Designed by DevZodiac Inc.
           </p>
         </div>
       </div>

@@ -45,8 +45,8 @@ const Header: React.FC = () => {
         <nav className="hidden md:flex items-center gap-10 text-[11px] font-bold uppercase tracking-[0.2em] text-black/60">
           <a href="#about" className="hover:text-black transition-colors">About</a>
           <a href="#focus" className="hover:text-black transition-colors">Expertise</a>
-          <a href="#projects" className="hover:text-black transition-colors">Projects</a>
-          <a href="mailto:hello@devzodiac.com" className="px-5 py-2.5 bg-black text-white hover:bg-black/80 transition-all">
+          <a href="#projects" className="hover:text-black transition-colors">Updates</a>
+          <a href="mailto:devzodiacacademy@gmail.com" className="px-5 py-2.5 bg-black text-white hover:bg-black/80 transition-all">
             Contact
           </a>
         </nav>
