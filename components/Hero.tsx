@@ -241,7 +241,7 @@ const Hero: React.FC = () => {
         </div>
       </div>
       
-      <style jsx>{`
+      <style>{`
         @keyframes particle-float {
           0%, 100% {
             transform: translateY(0) translateX(0);
